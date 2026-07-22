@@ -1,0 +1,42 @@
+Attacks & its types on 5G networks
+
+1) What kind of Attacks act on 5G networks and beyond?
+
+DDoS Attacks
+Edge node compromise
+Eavesdropping
+GTP-U Exploitation
+Software and API exploits
+Jamming
+Botnets and Malware
+Supply chain Attacks
+Membership Interference Attacks
+Impersonation attack
+Man in the middle attack
+
+-Referred from (i) backend.orbit.dtu.dk, (ii) www.ndss-sympossium.org, (iii) www.paloaltonetworks.com, (iv) onlinelibrary.wiley.com
+
+
+2) What is a 5G network and its technological capabilities?
+
+	A 5G network is the 5th generation of wireless cellular technology. The evolution of 5G builds upon 4G systems with a convergence of Internet services with legacy mobile networking standards leading to what is commonly referred to as the ‘mobile Internet’ over Heterogeneous Networks (HetNets), with very high‐speed broadband. 5G offers higher upload and download speeds, more consistent connections and improved capacity than the previous networks. For example, Self-driving cars, advanced gaming and technological applications, and live streaming media often require and greatly benefit from 5G connectivity.
+5G networks are required in domains like IoT (Internet of Things), Automation, generative AI, VR (Virtual Reality) etc. which demand a massive amount of data creation that the lower network connections couldn't cater to.
+
+-referred from (i) aws.amazon.com, (ii) Fundamentals of 5G Mobile Networks
+
+
+3) What underlying technologies make up 5G?
+
+	5G is based on OFDM (Orthogonal frequency-division multiplexing), a method of modulating a digital signal across several different channels to reduce interference. 5G uses 5G NR air interface alongside OFDM principles. 5G also uses wider bandwidth technologies such as sub-6 GHz and mmWaves.
+
+OFDM: It is a type of digital transmission used in digital modulation for encoding digital (binary) data on multiple carrier frequencies. OFDM has developed into a popular scheme for wideband digital communication, used in applications such as digital television and audio broadcasting, DSL(Digital Subscriber Line) internet access, wireless networks, power line networks
+
+-referred from (i) www.qualcomm.com, (ii) en.wikipedia.org
+
+4) What can these attacks be classified into?
+
+	the attacks can be classified into: Denial of service (DoS), 
+
+-referred from onlinelibrary.wiley.com
+
+5) machine learning-based approach?
